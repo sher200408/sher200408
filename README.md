@@ -1,13 +1,13 @@
 ### Hi Bro <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="3%"> 👨‍💻
 
-<!-- <code><img src="https://www.freepnglogos.com/uploads/html5-logo-png/html5-logo-html-logo-10.png" width="30px"></code>
+<code><img src="https://www.freepnglogos.com/uploads/html5-logo-png/html5-logo-html-logo-10.png" width="30px"></code>
 <code><img src="https://batflat.org/themes/default/img/css-logo.png" width="20px"></code>
 <code><img src="https://icon-library.com/images/b-icon/b-icon-0.jpg" width="30px"></code>
 <code><img src="https://brandslogos.com/wp-content/uploads/images/large/javascript-logo-black-and-white.png" width="30px"></code>
-<code><img src="https://img.icons8.com/ios7/600/FFFFFF/python.png" width="30px"></code>-->
-<!-- <code><img src="https://www.svgrepo.com/show/508908/django.svg" width="30px"></code> 
+<code><img src="https://img.icons8.com/ios7/600/FFFFFF/python.png" width="30px"></code>
+<code><img src="https://www.svgrepo.com/show/508908/django.svg" width="30px"></code> 
 <code><img src="https://www.svgrepo.com/show/342053/mysql.svg" width="50px"></code>
-<code><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeYkGr_0XFklF2MwlGDmGcd5QLC3KWzI5OXw&s" width="30px"></code> -->
+<code><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeYkGr_0XFklF2MwlGDmGcd5QLC3KWzI5OXw&s" width="30px"></code> 
 <!--<code><img src="https://cdn.freebiesupply.com/logos/large/2x/react-1-logo-black-and-white.png" width="30px"></code>
 <code><img src="https://cdn.freebiesupply.com/logos/large/2x/redux-logo-black-and-white.png" width="30px"></code>
 <code><img src="https://cdn.freebiesupply.com/logos/large/2x/material-ui-logo-black-and-white.png" width="30px"></code>
@@ -21,7 +21,7 @@
 - 📨&nbsp; How to reach me: 
 
 https://img.shields.io/badge/hp%20laptop-0096D6?style=for-the-badge&logo=hp&logoColor=white
-
+<!-- 
 #### Brauzlar ishlataman 
 https://img.shields.io/badge/Firefox_Browser-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white
 #### Virtualization 
@@ -70,4 +70,4 @@ https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgres
 https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white
 https://img.shields.io/badge/Sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white
 ### ☁ Cloud 
-https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white
+https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white -->
