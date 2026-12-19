@@ -21,10 +21,10 @@
 - 📨&nbsp; How to reach me: 
 
 https://img.shields.io/badge/hp%20laptop-0096D6?style=for-the-badge&logo=hp&logoColor=white
-<!-- 
+
 #### Brauzlar ishlataman 
-https://img.shields.io/badge/Firefox_Browser-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white
-#### Virtualization 
+<img src="{[BadgeURLHere](https://img.shields.io/badge/Firefox_Browser-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)}" />
+<!-- #### Virtualization 
 https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white
 #### Terminal
 https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white
