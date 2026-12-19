@@ -1,7 +1,7 @@
 ### Hi Bro <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="3%"> 👨‍💻
 
 <code><img src="https://www.freepnglogos.com/uploads/html5-logo-png/html5-logo-html-logo-10.png" width="30px"></code>
-<code><img src="https://short.do/6fB1r1" width="30px"></code>
+<code><img src="https://short.do/6fB1r1" width="40px"></code>
 <code><img src="https://short.do/bLgsWN" width="30px"></code>
 <code><img src="https://brandslogos.com/wp-content/uploads/images/large/javascript-logo-black-and-white.png" width="30px"></code>
 <code><img src="https://img.icons8.com/ios7/600/FFFFFF/python.png" width="30px"></code>
