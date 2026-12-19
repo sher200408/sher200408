@@ -23,6 +23,7 @@
 https://img.shields.io/badge/hp%20laptop-0096D6?style=for-the-badge&logo=hp&logoColor=white
 
 #### Brauzlar ishlataman 
+![image]({[BadgeURLHere](https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white)})
 <img src="{[BadgeURLHere](https://img.shields.io/badge/Firefox_Browser-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)}" />
 <!-- #### Virtualization 
 https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white
