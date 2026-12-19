@@ -25,6 +25,8 @@ https://img.shields.io/badge/hp%20laptop-0096D6?style=for-the-badge&logo=hp&logo
 #### Brauzlar ishlataman 
 ![image]({[BadgeURLHere](https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white)})
 <img src="{[BadgeURLHere](https://img.shields.io/badge/Firefox_Browser-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white)}" />
+<img src="{https://img.shields.io/badge/Firefox_Browser-FF7139?style=for-the-badge&logo=Firefox-Browser&logoColor=white}" />
+![image]({BadgeURLHere})
 <!-- #### Virtualization 
 https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white
 #### Terminal
